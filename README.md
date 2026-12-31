@@ -52,7 +52,7 @@ ML-adjacent behavioral analytics pipeline: clickstream data generation, cart aba
 ### Quickstart
 
 ```bash
-git clone https://github.com/nicholasjh-work/web-behavior-insights.git
+git clone https://github.com/nicholashidalgo/web-behavior-insights.git
 cd web-behavior-insights
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt

@@ -274,7 +274,7 @@ export default function App(){
         <View/>
         <div style={{marginTop:40,paddingTop:20,borderTop:"1px solid var(--b)",display:"flex",justifyContent:"space-between",fontSize:11,color:"var(--d)"}}>
           <div>Built by Nicholas Hidalgo / E-commerce clickstream behavioral analytics</div>
-          <div>Python + pandas + scikit-learn + React / github.com/nicholasjh-work/web-behavior-insights</div>
+          <div>Python + pandas + scikit-learn + React / github.com/nicholashidalgo/web-behavior-insights</div>
         </div>
       </div>
     </div>
